@@ -94,9 +94,9 @@ const Map<String, String> liturgyLabels = {
   'retry': 'recommencer',
   'or': '[rubric]ou bien :[/rubric]',
   "officeIntroduction":
-      "R/ Dieu, viens à mon aide.\nV/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui était et qui vient,\npour les siècles des siècles.\nAmen. Alléluia.",
+      "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen. Alléluia.",
   "officeIntroductionLent":
-      "R/ Dieu, viens à mon aide.\nV/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui était et qui vient,\npour les siècles des siècles.\nAmen.",
+      "V/ Dieu, viens à mon aide.\nR/ Seigneur, à notre secours.\n\nGloire au Père, et au Fils, et au Saint-Esprit,\nau Dieu qui est, qui était et qui vient,\npour les siècles des siècles.\nAmen.",
   "invitatoryIntroduction":
       "R/ Seigneur, ouvre mes lèvres.\nV/ Et ma bouche publiera ta louange.",
   "officeBenediction":

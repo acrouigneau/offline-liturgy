@@ -18,7 +18,7 @@ const liturgicalTimeLabels = {
   'lent': 'Carême',
   'christmas': 'Temps de Noël',
   'holyweek': 'Semaine Sainte',
-  'paschaloctave': 'Octave Pascal',
+  'paschaloctave': 'Octave pascale',
   'christmasoctave': 'Octave de Noël',
 };
 
@@ -29,7 +29,7 @@ const liturgicalTimeLabelsDative = {
   'lent': 'du Carême',
   'christmas': 'du Temps de Noël',
   'holyweek': 'de la Semaine Sainte',
-  'paschaloctave': 'de l’Octave Pascal',
+  'paschaloctave': 'de l’Octave pascale',
   'christmasoctave': 'de l’Octave de Noël',
 };
 
@@ -52,7 +52,7 @@ const Map<String, String> liturgyLabels = {
   'introduction': 'Introduction',
   'simeon_canticle': 'Cantique de Syméon',
   'oration': 'Oraison',
-  'marial_hymns': 'Hymnes Mariales',
+  'marial_hymns': 'Hymnes mariales',
   'hymns': 'Hymne',
   'te-deum': 'Te Deum',
   'blessing': 'Bénédiction',
@@ -170,14 +170,14 @@ const Map<String, String> readingsTypeLabels = {
 const Map<String, String> massTypeLabels = {
   'EVENING_MASS': 'Messe de la veille au soir',
   'NIGHT_MASS': 'Messe de la nuit',
-  'DAWN_MASS': 'Messe de l’Aurore',
+  'DAWN_MASS': 'Messe de l’aurore',
   'DAY_MASS': 'Messe du jour',
-  'VIGIL_MASS': 'Messe de Vigile',
+  'VIGIL_MASS': 'Messe de vigile',
   'EASTER_VIGIL': 'Vigile de Pâques',
   'FIRST_MASS': 'Première messe',
   'SECOND_MASS': 'Deuxième messe',
   'THIRD_MASS': 'Troisième messe',
-  'CHRISM_MASS': 'Messe Chrismale',
+  'CHRISM_MASS': 'Messe chrismale',
   'CAENA_DOMINI': 'Messe en mémoire de la Cène du Seigneur',
   'CELEBRATION_OF_THE_PASSION': 'Célébration de la Passion',
   'PROCESSION_WITH_PALMS': 'Procession des Rameaux',

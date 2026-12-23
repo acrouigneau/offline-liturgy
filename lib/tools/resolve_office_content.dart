@@ -5,16 +5,8 @@ import '../assets/libraries/psalms_library.dart';
 import '../assets/libraries/hymns_library.dart';
 import '../assets/libraries/eucharistic_prayer_communicantes_library.dart';
 import '../assets/libraries/prefaces_library.dart';
-import 'constants.dart';
 import 'data_loader.dart';
-
-/// Returns the SVG lookup key for a psalm code, stripping the part suffix
-/// from multi-part psalms (e.g. PSALM_134_1 → PSALM_134) while leaving
-/// OT_N and NT_N keys unchanged.
-String _svgKey(String psalmCode) =>
-    psalmCode.replaceFirstMapped(_psalmPart, (m) => m.group(1)!);
-
-final _psalmPart = RegExp(r'^(PSALM_\d+)_\d+$');
+import 'psalm_tone_loader.dart';
 
 /// Resolves psalm and hymn codes into full content instances.
 /// Works for any office type — just pass the relevant fields.
@@ -48,8 +40,7 @@ Future<void> resolveOfficeContent({
     if (psalmTones) {
       psalmTasks.addAll(
         psalmody.where((e) => e.psalm != null && e.svgData == null).map(
-              (e) => dataLoader
-                  .load('$psalmTonesFilePath/${_svgKey(e.psalm!)}.svg')
+              (e) => loadPsalmTone(dataLoader, e.psalm!)
                   .then((content) {
                 if (content.isNotEmpty) e.svgData = [content];
               }),
@@ -79,7 +70,7 @@ Future<void> resolveOfficeContent({
     if (psalmTones && inv.psalmsSvgData == null) {
       psalmTasks.add(
         Future.wait(invPsalms.map((code) =>
-                dataLoader.load('$psalmTonesFilePath/${_svgKey(code)}.svg')))
+                loadPsalmTone(dataLoader, code)))
             .then((results) {
           inv.psalmsSvgData = results
               .map((content) => content.isNotEmpty ? <String>[content] : null)

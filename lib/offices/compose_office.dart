@@ -2,10 +2,10 @@ import '../assets/libraries/psalms_library.dart';
 import '../classes/hour_prayer_class.dart';
 import '../classes/office_elements_class.dart';
 import '../tools/celebration_index.dart';
-import '../tools/constants.dart';
 import '../tools/date_tools.dart';
 import '../tools/paschal_antiphon.dart';
 import '../tools/resolve_office_content.dart';
+import '../tools/psalm_tone_loader.dart';
 
 /// Builds an office for [context] from its layers, loaded in parallel: the
 /// ferial day ([ferial]), the celebration's own file ([proper], given its
@@ -101,7 +101,7 @@ Future<void> completeHourPrayer(
       psalmTones: psalmTones,
     ),
     psalmTones
-        ? context.dataLoader.load('$psalmTonesFilePath/$canticleSvgCode.svg')
+        ? loadPsalmTone(context.dataLoader, canticleSvgCode)
         : Future.value(''),
     psalmsLibrary.get(canticleSvgCode, context.dataLoader),
     latinCanticlesLibrary.get(canticleSvgCode, context.dataLoader),

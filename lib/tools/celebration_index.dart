@@ -2,7 +2,8 @@ import 'dart:convert';
 import 'data_loader.dart';
 import 'constants.dart';
 
-Future<Map<String, String>>? _indexFuture;
+final _indexFutures =
+    Expando<Future<Map<String, String>>>("celebration indexes");
 
 Future<Map<String, String>> _buildIndex(DataLoader dataLoader) async {
   final raw = await dataLoader.loadJson('calendar_data/index.json');
@@ -16,24 +17,21 @@ Future<Map<String, String>> _buildIndex(DataLoader dataLoader) async {
   return map;
 }
 
-/// Returns the shared index (code → directory name), content-addressed —
-/// not by which DataLoader instance fetched it, since a fresh loader is
-/// created per call in some consumers (e.g. Flutter) despite always
-/// resolving the same underlying asset source.
-/// Loads once on first call; all callers share the same Future. An empty or
-/// failed load is not kept, so that the next call retries instead of
-/// resolving every code to the ferial directory for as long as the app runs.
-Future<Map<String, String>> celebrationDirIndex(DataLoader dataLoader) {
-  return _indexFuture ??= () async {
-    try {
-      final index = await _buildIndex(dataLoader);
-      if (index.isEmpty) _indexFuture = null;
-      return index;
-    } catch (_) {
-      _indexFuture = null;
-      rethrow;
+/// Returns the index (code → directory name) for this immutable asset source.
+/// Concurrent reads share a future; an empty or failed load is not kept.
+Future<Map<String, String>> celebrationDirIndex(DataLoader dataLoader) async {
+  final key = assetCacheKey(dataLoader);
+  final pending = _indexFutures[key] ??= _buildIndex(dataLoader);
+  try {
+    final index = await pending;
+    if (index.isEmpty && identical(_indexFutures[key], pending)) {
+      _indexFutures[key] = null;
     }
-  }();
+    return index;
+  } catch (_) {
+    if (identical(_indexFutures[key], pending)) _indexFutures[key] = null;
+    rethrow;
+  }
 }
 
 /// Returns the asset path of the YAML file of a celebration code, e.g.
@@ -46,6 +44,6 @@ Future<String> dirPathForCode(String code, DataLoader dataLoader) async {
   final index = await celebrationDirIndex(dataLoader);
   return switch (index[code]) {
     'sanctoral' => sanctoralFilePath,
-    _           => ferialFilePath,
+    _ => ferialFilePath,
   };
 }

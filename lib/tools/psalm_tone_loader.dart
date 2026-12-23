@@ -40,16 +40,17 @@ Future<Map<String, String>?> _readAliases(DataLoader loader) async {
 }
 
 Future<Map<String, String>?> _aliases(DataLoader loader) async {
-  final pending = _aliasCache[loader] ??= _readAliases(loader);
+  final key = assetCacheKey(loader);
+  final pending = _aliasCache[key] ??= _readAliases(loader);
   try {
     final result = await pending;
-    if (result == null && identical(_aliasCache[loader], pending)) {
-      _aliasCache[loader] = null; // absent or malformed: allow a later retry
+    if (result == null && identical(_aliasCache[key], pending)) {
+      _aliasCache[key] = null; // absent or malformed: allow a later retry
     }
     return result;
   } catch (_) {
-    if (identical(_aliasCache[loader], pending)) {
-      _aliasCache[loader] = null;
+    if (identical(_aliasCache[key], pending)) {
+      _aliasCache[key] = null;
     }
     rethrow;
   }

@@ -15,9 +15,9 @@ typedef _HymnLists = ({
   Set<String> afterAscension,
 });
 
-/// hymns/000_list.yaml, loaded once and shared by concurrent callers. A
-/// failed load is not kept, so that the next call retries.
-Future<_HymnLists>? _hymnLists;
+/// hymns/000_list.yaml, loaded once per asset source and shared by
+/// concurrent callers. Failed loads can be retried.
+final _hymnLists = Expando<Future<_HymnLists>>("hymn lists");
 
 Map<String, List<String>> _toStringListMap(dynamic yamlMap) {
   final result = <String, List<String>>{};
@@ -31,31 +31,36 @@ Map<String, List<String>> _toStringListMap(dynamic yamlMap) {
 Set<String> _toStringSet(dynamic yamlList) =>
     (yamlList as YamlList).map((e) => e as String).toSet();
 
-Future<_HymnLists> _loadHymnLists(DataLoader dataLoader) =>
-    _hymnLists ??= () async {
-      try {
-        final content = await dataLoader.loadYaml('hymns/000_list.yaml');
-        if (content.isEmpty) {
-          throw Exception(
-              'Asset not found: hymns/000_list.yaml — run flutter pub get');
-        }
-        final parsed = loadYaml(content);
-        if (parsed is! Map) {
-          throw Exception('Invalid YAML structure in hymns/000_list.yaml');
-        }
-        return (
-          seasons: _toStringListMap(parsed['hymn_list']),
-          tierce: _toStringListMap(parsed['tierce_hymn_list']),
-          sexte: _toStringListMap(parsed['sexte_hymn_list']),
-          none: _toStringListMap(parsed['none_hymn_list']),
-          noDraw: _toStringSet(parsed['no_draw_hymn_list']),
-          afterAscension: _toStringSet(parsed['after_ascension_hymn_list']),
-        );
-      } catch (_) {
-        _hymnLists = null;
-        rethrow;
-      }
-    }();
+Future<_HymnLists> _loadHymnLists(DataLoader dataLoader) async {
+  final key = assetCacheKey(dataLoader);
+  final pending = _hymnLists[key] ??= _readHymnLists(dataLoader);
+  try {
+    return await pending;
+  } catch (_) {
+    if (identical(_hymnLists[key], pending)) _hymnLists[key] = null;
+    rethrow;
+  }
+}
+
+Future<_HymnLists> _readHymnLists(DataLoader dataLoader) async {
+  final content = await dataLoader.loadYaml('hymns/000_list.yaml');
+  if (content.isEmpty) {
+    throw Exception(
+        'Asset not found: hymns/000_list.yaml — run flutter pub get');
+  }
+  final parsed = loadYaml(content);
+  if (parsed is! Map) {
+    throw Exception('Invalid YAML structure in hymns/000_list.yaml');
+  }
+  return (
+    seasons: _toStringListMap(parsed['hymn_list']),
+    tierce: _toStringListMap(parsed['tierce_hymn_list']),
+    sexte: _toStringListMap(parsed['sexte_hymn_list']),
+    none: _toStringListMap(parsed['none_hymn_list']),
+    noDraw: _toStringSet(parsed['no_draw_hymn_list']),
+    afterAscension: _toStringSet(parsed['after_ascension_hymn_list']),
+  );
+}
 
 // --- HYMN SELECTION LOGIC ---
 

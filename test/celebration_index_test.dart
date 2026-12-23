@@ -1,4 +1,4 @@
-// celebrationDirIndex() caches index.json for the whole process; an empty
+// celebrationDirIndex() caches index.json for the asset source; an empty
 // or failed first load must not be kept, or every sanctoral code would be
 // looked up in the ferial directory until the app restarts.
 
@@ -16,11 +16,10 @@ class _FlakyLoader extends DataLoader {
 
 void main() {
   test('an empty index.json is retried on the next call', () async {
-    final loader =
-        _FlakyLoader(['', '{"roman/saint": {"dir": "sanctoral"}}']);
+    final loader = _FlakyLoader(['', '{"roman/saint": {"dir": "sanctoral"}}']);
     expect(await celebrationDirIndex(loader), isEmpty);
     expect(await celebrationDirIndex(loader), {'roman/saint': 'sanctoral'});
-    expect(await dirPathForCode('roman/saint', loader),
-        'calendar_data/sanctoral');
+    expect(
+        await dirPathForCode('roman/saint', loader), 'calendar_data/sanctoral');
   });
 }

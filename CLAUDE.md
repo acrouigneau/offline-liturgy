@@ -72,6 +72,14 @@
   decision. The script prints a `NOTE:` line per location listing exactly which entries are dead
   references, for spotting incomplete diocese files without checking the app.
 
+  ## Asset cache isolation
+  Caches for the celebration index, parsed YAML, text library, hymn lists,
+  psalm-tone aliases and celebration detection are isolated by DataLoader
+  instance. Consumers reading one immutable asset bundle may implement
+  `SharedAssetDataLoader` and return a stable `AssetCacheIdentity` token for
+  that bundle (e.g. all FlutterDataLoader instances using the same rootBundle).
+  Never reuse a token across different versions, fixtures or bundles.
+
   ## Two liturgical years always built
   `getCalendar()` always builds year N + year N+1 to avoid boundary issues.
 

@@ -50,27 +50,24 @@ double effectivePrecedence(int precedence, String code) {
   return precedence.toDouble();
 }
 
-/// Per-calendar memo of [detectCelebrations], keyed by date. An [Expando]
+/// Per-calendar memo of [detectCelebrations], keyed by asset source and date.
+/// An [Expando]
 /// holds its values weakly with respect to the calendar: once a calendar is
 /// no longer used (the app rebuilds one on each region change, or for the
 /// calendar view of another year), its entries are released with it,
 /// instead of being kept alive forever by a global map.
-final Expando<Map<DateTime, Future<List<CelebrationContext>>>>
-    _detectCelebrationsCache = Expando('detectCelebrationsCache');
+final _detectCelebrationsCache =
+    Expando<Expando<Map<DateTime, Future<List<CelebrationContext>>>>>(
+        'detectCelebrationsCache');
 
 /// Detects all possible celebrations for a given date
 /// Returns a list of CelebrationContext sorted by precedence (lowest first)
 ///
 /// This is the common function used by all office detection wrappers
 /// (morning, readings, vespers, etc.) — several of which call it for the
-/// same (calendar, date) within a single day's rendering (e.g. Vespers and
-/// Compline each call it twice, for today and tomorrow), so the result is
-/// memoized per (calendar, date). Not keyed by dataLoader: some consumers
-/// (e.g. Flutter) construct a fresh loader per call despite it always
-/// resolving the same underlying asset source, so including it in the key
-/// would defeat the cache; calendar already changes when the data source
-/// does (e.g. switching location rebuilds it).
-///
+/// same (calendar, date, immutable asset source) within a single day's
+/// rendering (e.g. Vespers and Compline call it for today and tomorrow).
+/// Consumers using one bundle can share its explicit cache token.
 /// An empty or failed result is not kept: the next call must be able to
 /// retry instead of showing an empty day for as long as the calendar lives.
 Future<List<CelebrationContext>> detectCelebrations(
@@ -78,7 +75,8 @@ Future<List<CelebrationContext>> detectCelebrations(
   DateTime date,
   DataLoader dataLoader,
 ) {
-  final perDate = _detectCelebrationsCache[calendar] ??= {};
+  final perSource = _detectCelebrationsCache[calendar] ??= Expando();
+  final perDate = perSource[assetCacheKey(dataLoader)] ??= {};
   final cached = perDate[date];
   if (cached != null) return cached;
 

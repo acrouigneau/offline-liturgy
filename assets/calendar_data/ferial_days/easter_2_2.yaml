@@ -1,5 +1,5 @@
 celebration:
-  title: Mardi de la deuxième semaine du temps Pascal
+  title: Mardi de la deuxième semaine du temps pascal
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -20,6 +20,9 @@ readings:
   - psalm: PSALM_36_3
     antiphon:
     - Béni sois-tu, Père ; aux tout petits tu révèles le secret de ton amour, alléluia.
+  verse: |-
+    V/ Ressuscité des morts, le Christ ne meurt plus, alléluia.
+    Sur lui, la mort n’a plus aucun pouvoir, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: Lettres aux Églises d’Éphèse et de Smyrne
@@ -50,7 +53,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 2, 1-11
   patristicReading:
-  - title: LETTRE DE SAINT FULGENCE DE RUSPE À MONIME
+  - title: Lettre de saint Fulgence de Ruspe à Monime
     subtitle: |-
       « Nous sommes un seul corps,
       car nous avons tous part à un seul pain »

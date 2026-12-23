@@ -1,5 +1,5 @@
 celebration:
-  title: Lundi de la cinquième semaine du temps Pascal
+  title: Lundi de la cinquième semaine du temps pascal
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -21,6 +21,9 @@ readings:
     antiphon:
     - |-
       Seigneur, tu me tires des portes de la mort : je proclame ta louange, alléluia.
+  verse: |-
+    V/ Mon cœur et ma chair sont un cri, alléluia,
+    vers le Dieu vivant, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: La victoire du Messie
@@ -48,7 +51,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 19, 11-21
   patristicReading:
-  - title: HOMÉLIE PASCALE DE SAINT GRÉGOIRE DE NYSSE
+  - title: Homélie pascale de saint Grégoire de Nysse
     subtitle: Le Premier-né de la création nouvelle.
     content: |-
       Maintenant le règne de la vie est venu, le pouvoir de la mort a été détruit. Il est survenu une autre naissance, une vie différente, un nouveau genre de vie, une transformation de notre nature elle-même. Quelle naissance ? Celle qui est l’œuvre %non de la chair et du sang, ni d’une volonté charnelle, ni d’une volonté d’homme : la naissance qui vient de Dieu%.

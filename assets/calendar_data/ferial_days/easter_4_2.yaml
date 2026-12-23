@@ -1,5 +1,5 @@
 celebration:
-  title: Mardi de la quatrième semaine du temps Pascal
+  title: Mardi de la quatrième semaine du temps pascal
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -19,6 +19,9 @@ readings:
   - psalm: PSALM_101_3
     antiphon:
     - Seigneur, tu règnes à jamais, et tes années n’ont pas de fin, alléluia.
+  verse: |-
+    V/ Ressuscité des morts, le Christ ne meurt plus, alléluia.
+    Sur lui, la mort n’a plus aucun pouvoir, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: La victoire de l’Agneau
@@ -52,7 +55,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 14, 1-13
   patristicReading:
-  - title: HOMÉLIE DE SAINT PIERRE CHRYSOLOGUE SUR LE SACRIFICE SPIRITUEL
+  - title: Homélie de saint Pierre Chrysologue sur le sacrifice spirituel
     subtitle: « Tu as fait de nous un royaume et des prêtres pour notre Dieu »
     content: |-
       %Je vous adjure par la miséricorde de Dieu%. Saint Paul nous demande, ou plutôt c’est Dieu qui nous demande par l’intermédiaire de Paul : Dieu veut être aimé plus qu’il ne veut être craint. Dieu demande parce qu’il ne veut pas tellement être Seigneur qu’être Père. Dieu demande avec miséricorde pour ne pas exiger avec rigueur. ~ 

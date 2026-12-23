@@ -1,5 +1,5 @@
 celebration:
-  title: Vendredi de la quatrième semaine du temps Pascal
+  title: Vendredi de la quatrième semaine du temps pascal
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -19,6 +19,9 @@ readings:
   - psalm: PSALM_77_3
     antiphon:
     - Pardonné dans le Christ, le monde est réconcilié avec Dieu, alléluia.
+  verse: |-
+    V/ En ta résurrection, ô Christ, alléluia,
+    le ciel et la terre se réjouissent, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: La grande prostituée
@@ -47,7 +50,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 17, 1-18
   patristicReading:
-  - title: LETTRE DE SAINT CLÉMENT DE ROME AUX CORINTHIENS
+  - title: Lettre de saint Clément de Rome aux Corinthiens
     subtitle: « Je suis le chemin »
     content: |-
       Voici quel est le chemin, mes bien-aimés, par lequel nous avons trouvé le salut : Jésus Christ, le grand prêtre qui présente nos offrandes, le protecteur et le soutien de notre faiblesse. 

@@ -1,5 +1,5 @@
 celebration:
-  title: Samedi après l’Ascension de la sixième semaine du temps Pascal
+  title: Samedi après l’Ascension de la sixième semaine du temps pascal
 invitatory:
   antiphon:
   - Alléluia, Jésus est vainqueur, il nous a promis l’Esprit Saint.
@@ -18,6 +18,9 @@ readings:
   - psalm: PSALM_105_3
     antiphon:
     - Toutes les promesses de Dieu s’accomplissent en Jésus Christ, alléluia.
+  verse: |-
+    V/ Dieu nous a fait renaître, alléluia.
+    pour une vivante espérance, alléluia.
   biblicalReading:
   - title: LECTURE DE LA 1^re LETTRE DE SAINT JEAN
     subtitle: Aimer, à l’exemple du Fils de Dieu
@@ -43,7 +46,7 @@ readings:
     - title: Lecture de la 1^re lettre de saint Jean
       ref: 1Jn 3, 11-17
   patristicReading:
-  - title: COMMENTAIRE DE SAINT AUGUSTIN SUR L’ÉVANGILE DE JEAN
+  - title: Commentaire de saint Augustin sur l’Évangile de Jean
     subtitle: Les deux vies
     content: |-
       L’Église connaît deux genres de vie qui lui ont été révélés et recommandés par Dieu. L’une de ces vies est dans la foi, l’autre dans la vision ; l’une pour le temps du voyage, l’autre pour la demeure d’éternité ; l’une dans le labeur, l’autre dans le repos ; l’une sur la route, l’autre dans la patrie ; l’une dans le travail de l’action, l’autre dans la récompense de la contemplation. ~ 

@@ -1,5 +1,5 @@
 celebration:
-  title: Troisième Dimanche de Pâques
+  title: Troisième dimanche de Pâques
   subtitle:
 invitatory:
   antiphon:
@@ -66,6 +66,9 @@ readings:
   - psalm: PSALM_144_3
     antiphon:
     - Tout pouvoir m’a été donné au ciel et sur la terre. Alléluia.
+  verse: |-
+    V/ Ma chair a refleuri, alléluia,
+    de tout cœur, je rends grâce, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: L’Agneau ouvre les 6 premiers sceaux
@@ -93,7 +96,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 6, 1-17
   patristicReading:
-  - title: PREMIÈRE APOLOGIE DE SAINT JUSTIN
+  - title: Première apologie de saint Justin
     subtitle: La célébration de l’Eucharistie
     content: |-
       %Le philosophe, Justin, membre de la communauté de Rome — où il fut martyrisé en 165 — est pour nous le premier témoin de l’Eucharistie de cette communauté%.

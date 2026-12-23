@@ -1,5 +1,5 @@
 celebration:
-  title: Mardi de la troisième semaine du temps Pascal
+  title: Mardi de la troisième semaine du temps pascal
 invitatory:
   antiphon:
   - Le Seigneur est vraiment ressuscité, alléluia !
@@ -20,6 +20,9 @@ readings:
   - psalm: PSALM_67_3
     antiphon:
     - Il est sorti en vainqueur, le Fils de Dieu, pour triompher encore, alléluia.
+  verse: |-
+    V/ Ressuscité des morts, le Christ ne meurt plus, alléluia.
+    Sur lui, la mort n’a plus aucun pouvoir, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: Les 7 anges et le châtiment de la terre
@@ -50,7 +53,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 8, 1-13
   patristicReading:
-  - title: HOMÉLIE DE SAINT AUGUSTIN SUR LE PSAUME 149
+  - title: Homélie de saint Augustin sur le psaume 149
     subtitle: Le chant nouveau
     content: |-
       %Chantez au Seigneur un chant nouveau, sa louange est dans l’assemblée des fidèles%. 

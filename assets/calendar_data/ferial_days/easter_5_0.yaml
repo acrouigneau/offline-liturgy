@@ -1,5 +1,5 @@
 celebration:
-  title: Cinquième Dimanche de Pâques
+  title: Cinquième dimanche de Pâques
   subtitle:
 invitatory:
   antiphon:
@@ -67,6 +67,9 @@ readings:
     antiphon:
     - |-
       Croyons en Dieu : il a ressuscité le Christ et lui a donné la gloire, alléluia.
+  verse: |-
+    V/ Ma chair a refleuri, alléluia,
+    de tout cœur, je rends grâce, alléluia.
   biblicalReading:
   - title: LECTURE DU LIVRE DE L’APOCALYPSE
     subtitle: Les noces de l’Agneau
@@ -105,7 +108,7 @@ readings:
     - title: Lecture du livre de l’Apocalypse de saint Jean
       ref: Ap 18, 21 – 19, 10
   patristicReading:
-  - title: HOMÉLIE DE SAINT MAXIME DE TURIN POUR LA PÂQUE
+  - title: Homélie de saint Maxime de Turin pour la Pâque
     subtitle: Le jour qui n’a pas de nuit
     content: |-
       Par la résurrection du Christ, les enfers s’ouvrent, par les nouveaux membres de l’Église, la terre est renouvelée, et le ciel est ouvert par le Saint-Esprit. Car les enfers en s’ouvrant laissent sortir les morts, la terre renouvelée fait germer ceux qui ressuscitent, le ciel ouvert accueille ceux qui y montent. 

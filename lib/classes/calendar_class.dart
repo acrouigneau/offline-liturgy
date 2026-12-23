@@ -72,6 +72,7 @@ class Calendar {
     final list = day.feastList[found.precedence]!;
     list.removeAt(found.index);
     if (list.isEmpty) day.feastList.remove(found.precedence);
+    day.feastOrigins.remove(found.key);
   }
 
   /// Adds or updates a feast entry.
@@ -109,12 +110,21 @@ class Calendar {
     // Same precedence — replace in place (nothing to do for the same key)
     if (existing.precedence == precedence) {
       dayContent.feastList[precedence]![existing.index] = effectiveKey;
+      if (effectiveKey != existingFeastName) {
+        dayContent.feastOrigins.remove(existingFeastName);
+      }
       return effectiveKey;
     }
 
-    // Different precedence — remove from old bucket, add to new
+    // Different precedence — remove from old bucket, add to new. A rank
+    // change alone leaves the origin intact; replacing the qualified key
+    // does not inherit the obsolete origin of the replaced entry.
+    final origin = dayContent.feastOrigins[existingFeastName];
     _removeFeast(dayContent, existing);
     (dayContent.feastList[precedence] ??= []).add(effectiveKey);
+    if (origin != null && effectiveKey == existingFeastName) {
+      dayContent.feastOrigins[effectiveKey] = origin;
+    }
     return effectiveKey;
   }
 
@@ -146,13 +156,21 @@ class Calendar {
   /// Returns the qualified key as found in the calendar (e.g.
   /// `roman/peter_canisius_priest`), or null if no matching entry was found.
   String? moveItemToDate(String feastName, DateTime newDate, int precedence) {
+    final targetDay = calendarData[newDate];
+    if (targetDay == null) {
+      log('move: target $newDate outside the calendar, ignored',
+          name: 'Calendar', level: 900);
+      return null;
+    }
     final base = _baseName(feastName);
     for (final MapEntry(key: oldDate, value: day) in calendarData.entries) {
       final found = _findByBaseName(day, base);
       if (found == null) continue;
+      final origin = day.feastOrigins[found.key];
       if (oldDate != newDate) _removeFeast(day, found);
-      addItemToDay(newDate, precedence, found.key);
-      return found.key;
+      final storedKey = addItemToDay(newDate, precedence, found.key);
+      if (origin != null) targetDay.feastOrigins[storedKey] = origin;
+      return storedKey;
     }
 
     log('move: no feast named "$feastName" in the calendar, ignored',

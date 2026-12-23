@@ -26,6 +26,7 @@ feasts:
     day: 24
     precedence: 12
   daniel_brottier_priest:
+    properFile: france/daniel_brottier_priest
     month: 2
     day: 28
     precedence: 12
@@ -119,6 +120,7 @@ feasts:
     day: 28
     precedence: 12
   charles_de_foucauld_priest:
+    properFile: france/charles_de_foucauld_priest
     month: 12
     day: 1
     precedence: 12

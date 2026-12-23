@@ -43,6 +43,13 @@
   2nd Sunday of Easter, in `annunciation()`). Key and feastOrigins entry move with it.
   Feasts and memorials impeded stay dropped. See docs/preseances.md.
 
+  Local feast entries may explicitly reuse a qualified existing sanctoral
+  file using `properFile: france/charles_de_foucauld_priest` (same basename
+  as the feast key, no extension). The location still owns the date, rank and
+  origin; the reference does not add the feast to the source location's
+  calendar. The index must contain the file; unresolved explicit references
+  are logged and ignored, never substituted with an unrelated saint.
+
   ## Location picker (locationTree) pruning
   `LiturgyData.locationTree` (consumed by the Flutter location-picker UI) is `buildLocationTree()`
   pruned by `pruneUnavailableLocations()` to drop nodes with nothing usable, using the ids listed in

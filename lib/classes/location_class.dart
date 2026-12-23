@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:yaml/yaml.dart';
 import 'calendar_class.dart';
 import '../tools/date_tools.dart';
@@ -43,6 +45,9 @@ class LocationFeast {
   final String? relativeTo;
   final int? shift;
 
+  /// Explicitly shared proper file (qualified index code, without extension).
+  final String? properFile;
+
   const LocationFeast({
     required this.key,
     this.month,
@@ -50,6 +55,7 @@ class LocationFeast {
     required this.precedence,
     this.relativeTo,
     this.shift,
+    this.properFile,
   });
 
   /// Reads a feast entry, checking it right away: a malformed entry is
@@ -65,6 +71,13 @@ class LocationFeast {
     if (relativeTo == null && (data['month'] is! int || data['day'] is! int)) {
       throw FormatException('Feast "$key" needs month and day, or relativeTo');
     }
+    final properFile = data['properFile'];
+    if (properFile != null &&
+        (properFile is! String ||
+            !RegExp(r'^[a-z0-9_-]+/[a-z0-9_-]+$').hasMatch(properFile) ||
+            properFile.split('/').last != key)) {
+      throw FormatException('Feast "$key" has an invalid properFile reference');
+    }
     return LocationFeast(
       key: key,
       month: data['month'] as int?,
@@ -72,6 +85,7 @@ class LocationFeast {
       precedence: precedence,
       relativeTo: relativeTo,
       shift: data['shift'] as int?,
+      properFile: properFile as String?,
     );
   }
 }
@@ -200,7 +214,14 @@ class Location {
     }
 
     for (final feast in feasts) {
-      final key = '$id/${feast.key}';
+      final key = feast.properFile ?? '$id/${feast.key}';
+      if (feast.properFile != null &&
+          knownCodes.isNotEmpty &&
+          !knownCodes.contains(key)) {
+        log('properFile: unknown "$key" for "$id", ignored',
+            name: 'Location', level: 900);
+        continue;
+      }
       for (final d in feastDates(feast, liturgicalMainFeasts)) {
         final storedKey = calendar.addItemToDay(d, feast.precedence, key,
             knownCodes: knownCodes);

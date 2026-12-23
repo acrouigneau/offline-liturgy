@@ -213,9 +213,19 @@ def compute_validated_locations(index: dict) -> None:
         inherited = (resolvable_for_children(parent_id)
                      if parent_id in locations else set(common_keys))
 
-        entries = list((doc.get("feasts") or {}).keys()) + \
-            list((doc.get("move") or {}).keys())
-        dead = [k for k in entries if k not in own and k not in inherited]
+        feasts = doc.get("feasts") or {}
+        moves = doc.get("move") or {}
+        entries = list(feasts) + list(moves)
+        dead = []
+        for key, details in feasts.items():
+            source = details.get("properFile") if isinstance(details, dict) else None
+            if source is not None:
+                if (not isinstance(source, str) or source not in index
+                        or source.rsplit("/", 1)[-1] != key):
+                    dead.append(key)
+            elif key not in own and key not in inherited:
+                dead.append(key)
+        dead.extend(k for k in moves if k not in own and k not in inherited)
 
         if own or (entries and not dead):
             usable.append(loc_id)

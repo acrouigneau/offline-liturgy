@@ -54,6 +54,7 @@ feasts:
     day: 7
     precedence: 11
   charles_de_foucauld_priest:
+    properFile: france/charles_de_foucauld_priest
     month: 12
     day: 1
     precedence: 12

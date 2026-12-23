@@ -15,12 +15,39 @@ void main() {
     expect((relative.relativeTo, relative.shift), ('EASTER', 13));
   });
 
+  test('shared proper file must be a qualified reference of the same feast',
+      () {
+    final valid = LocationFeast.fromYaml('saint', {
+      'month': 6,
+      'day': 28,
+      'precedence': 12,
+      'properFile': 'france/saint',
+    });
+    expect(valid.properFile, 'france/saint');
+    for (final reference in [
+      'saint',
+      '../saint',
+      'france/other',
+      'france/saint.yaml',
+      42
+    ]) {
+      expect(
+          () => LocationFeast.fromYaml('saint', {
+                'month': 6,
+                'day': 28,
+                'precedence': 12,
+                'properFile': reference,
+              }),
+          throwsFormatException);
+    }
+  });
+
   test('a feast without precedence or date is rejected', () {
     expect(() => LocationFeast.fromYaml('a', {'month': 6, 'day': 28}),
         throwsFormatException);
     expect(() => LocationFeast.fromYaml('b', {'month': 6, 'precedence': 10}),
         throwsFormatException);
-    expect(() => LocationFeast.fromYaml('c', 'not a map'),
-        throwsFormatException);
+    expect(
+        () => LocationFeast.fromYaml('c', 'not a map'), throwsFormatException);
   });
 }

@@ -1,7 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:offline_liturgy/offline_liturgy.dart';
 import 'package:offline_liturgy/tools/data_loader.dart';
+import 'package:offline_liturgy/tools/resolve_office_content.dart';
 import 'package:offline_liturgy/tools/psalm_tone_loader.dart';
 import 'package:test/test.dart';
 
@@ -66,6 +68,19 @@ void main() {
     expect(await loadPsalmTone(loader, 'PSALM_19'), '');
     expect(loader.reads, isNot(contains('$root/../secret.svg')));
     expect(loader.reads, isNot(contains('$root/NT_7.svg')));
+  });
+
+  test('a removed alias reaches the actual office psalmody', () async {
+    final entry = PsalmEntry(psalm: 'PSALM_17');
+    final loader = FileSystemDataLoader();
+    await resolveOfficeContent(
+      psalmody: [entry],
+      dataLoader: loader,
+      psalmTones: true,
+    );
+    expect(entry.svgData, hasLength(1));
+    expect(entry.svgData!.single, await loadPsalmTone(loader, 'NT_7'));
+    expect(entry.svgData!.single, contains('<metadata id="midi">'));
   });
 
   test('all logical names in an installed compact manifest resolve', () async {

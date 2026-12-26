@@ -1,0 +1,2507 @@
+{
+  "versionSchema": 1,
+  "propers": {
+    "roman/holy_guardian_angels": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-rerum-conditor-anges-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-custodes-hominum-psallimus-angelos-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-orbis-patrator-optime-01"
+        }
+      ]
+    },
+    "roman/michael_gabriel_and_raphael_archangels": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-angelum-pacis-michael-ad-istam-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-festiva-vos-archangeli-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-tibi-christe-splendor-patris-01"
+        }
+      ]
+    },
+    "roman/gregory_i_the_great_pope": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-anglorum-iam-apostolus-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-anglorum-iam-apostolus-02"
+        }
+      ]
+    },
+    "christmas_28": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-audit-tyrannus-anxius-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-hymnum-canentes-martyrum-01"
+        }
+      ]
+    },
+    "roman/assumption_of_the_blessed_virgin_mary": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-aurora-velut-fulgida-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-gaudium-mundi-nova-stella-caeli-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-solis-o-virgo-radiis-amicta-01"
+        }
+      ]
+    },
+    "roman/annunciation_lent": {
+      "Secondes vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-ave-maris-stella-solennites-02"
+        }
+      ],
+      "Premières vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-agnoscat-omne-sculum-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-o-lux-salutis-nuntia-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-iam-caeca-vis-mortalium-01"
+        }
+      ]
+    },
+    "roman/annunciation_easter": {
+      "Secondes vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-ave-maris-stella-solennites-02"
+        }
+      ],
+      "Premières vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-agnoscat-omne-sculum-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-o-lux-salutis-nuntia-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-25-iam-caeca-vis-mortalium-01"
+        }
+      ]
+    },
+    "roman/bernard_of_clairvaux_abbot": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-bernarde-gemma-caelitum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-bernarde-gemma-caelitum-02"
+        }
+      ]
+    },
+    "roman/andrew_apostle": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-captator-olim-piscium-01"
+        }
+      ]
+    },
+    "roman/all_saints": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-caelorum-habitator-alme-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-redemptor-omnium-toussaint-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-salvator-saeculi-01"
+        }
+      ]
+    },
+    "christmas_26": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-christus-est-vita-veniens-in-orbem-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-festum-celebre-martyris-01"
+        }
+      ]
+    },
+    "christmas_27": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-cohors-beata-seraphim-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-virginis-virgo-venerande-custos-01"
+        }
+      ]
+    },
+    "roman/simon_and_jude_apostles": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-commune-vos-apostoli-01"
+        }
+      ]
+    },
+    "roman/our_lady_of_sorrows": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-eia-mater-fons-amoris-01",
+          "label": "H.VI — autre mélodie"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-eia-mater-fons-amoris-hii-01",
+          "label": "H.II — mélodie principale"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-stabat-mater-dolorosa-01",
+          "label": "H.VI — autre mélodie"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-stabat-mater-dolorosa-hii-01",
+          "label": "H.II — mélodie principale"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-virgo-virginum-praeclara-01",
+          "label": "H.VI — autre mélodie"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-virgo-virginum-praeclara-hii-01",
+          "label": "H.II — mélodie principale"
+        }
+      ]
+    },
+    "roman/jerome_of_stridon_priest": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-festiva-canimus-laude-hieronymum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-festiva-canimus-laude-hieronymum-02"
+        }
+      ]
+    },
+    "roman/ambrose_of_milan_bishop": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-fortem-piumque-praesulem-01"
+        }
+      ]
+    },
+    "roman/augustine_of_hippo_bishop": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-fulget-in-caelis-celebris-sacerdos-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-fulget-in-caelis-celebris-sacerdos-02"
+        }
+      ]
+    },
+    "roman/dedication_of_the_basilicas_of_saints_peter_and_paul_apostles": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-iam-bone-pastor-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-iam-bone-pastor-02"
+        }
+      ]
+    },
+    "roman/francis_of_assisi": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-in-caelesti-collegio-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-in-caelesti-collegio-02"
+        }
+      ]
+    },
+    "roman/martin_of_tours_bishop": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-iste-confessor-domini-sacratus-martin-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-iste-confessor-domini-sacratus-martin-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-martine-par-apostolis-01"
+        }
+      ]
+    },
+    "roman/john_chrysostom_bishop": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-laude-te-cives-superi-coronant-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-laude-te-cives-superi-coronant-02"
+        }
+      ]
+    },
+    "roman/exaltation_of_the_holy_cross_sunday": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-lignum-crucis-mirabile-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-salve-crux-sancta-salve-mundi-gloria-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-alias-vexilla-regis-prodeunt-semaine-sainte-09-14-croix-glorieuse"
+        }
+      ]
+    },
+    "roman/exaltation_of_the_holy_cross_week": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-lignum-crucis-mirabile-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-salve-crux-sancta-salve-mundi-gloria-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-alias-vexilla-regis-prodeunt-semaine-sainte-09-14-croix-glorieuse"
+        }
+      ]
+    },
+    "roman/queenship_of_the_blessed_virgin_mary": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-mole-gravati-criminum-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-quam-glorifica-luce-coruscas-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-rerum-supremo-in-vertice-01"
+        }
+      ]
+    },
+    "roman/nativity_of_the_blessed_virgin_mary": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-sancta-mundi-domina-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-beata-dei-genetrix-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-beata-dei-genetrix-02"
+        }
+      ]
+    },
+    "roman/luke_evangelist": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-plausibus-luca-canimus-triumphum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-plausibus-luca-canimus-triumphum-02"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-25-o-vir-beate-apostolis-comes-03"
+        }
+      ]
+    },
+    "roman/passion_of_saint_john_the_baptist": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-praecessor-almus-gratiae-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-praecessor-almus-gratiae-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-24-o-nimis-felix-meritique-celsi-02"
+        }
+      ]
+    },
+    "roman/immaculate_conception": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-praeclara-custos-virginum-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-te-dicimus-praeconio-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-in-plausu-grati-carminis-01"
+        }
+      ]
+    },
+    "roman/matthew_apostle": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-praeclara-qua-tu-gloria-01"
+        }
+      ]
+    },
+    "roman/agnes_of_rome_virgin": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-21-agnes-beatae-virginis-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-21-agnes-beatae-virginis-02"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-21-igne-divini-radians-amoris-01"
+        }
+      ]
+    },
+    "roman/conversion_of_saint_paul_the_apostle": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-25-excelsam-pauli-gloriam-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-25-pressi-malorum-pondere-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-01-25-doctor-egregie-01"
+        }
+      ]
+    },
+    "roman/presentation_of_the_lord_sunday": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-adorna-sion-thalamum-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-legis-sacratae-sanctis-caeremoniis-01"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-quod-chorus-vatum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-quod-chorus-vatum-02"
+        }
+      ]
+    },
+    "roman/presentation_of_the_lord_week": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-adorna-sion-thalamum-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-legis-sacratae-sanctis-caeremoniis-01"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-quod-chorus-vatum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-02-quod-chorus-vatum-02"
+        }
+      ]
+    },
+    "roman/chair_of_saint_peter_the_apostle": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-22-divina-vox-te-deligit-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-22-iam-bone-pastor-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-02-22-petrus-beatus-catenarum-laqueos-01"
+        }
+      ]
+    },
+    "roman/saint_joseph": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-19-clitum-ioseph-decus-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-19-iste-quem-laeti-colimus-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-19-te-ioseph-celebrent-01"
+        }
+      ]
+    },
+    "roman/joseph_the_worker": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-03-19-te-ioseph-celebrent-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-01-aurora-solis-nuntia-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-01-te-pater-ioseph-opifex-colende-01"
+        }
+      ]
+    },
+    "roman/mark_evangelist": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-25-mentibus-laetis-tua-festa-marce-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-25-mentibus-laetis-tua-festa-marce-02"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-25-o-vir-beate-apostolis-comes-01"
+        }
+      ]
+    },
+    "roman/barnabas_apostle": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-25-o-vir-beate-apostolis-comes-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-11-barnabe-clarum-colimus-tropum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-11-barnabe-clarum-colimus-tropum-02"
+        }
+      ]
+    },
+    "europe/catherine_of_siena_virgin": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-29-te-catharina-maximis-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-29-te-catharina-maximis-02"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-04-29-virgo-prudentum-comitata-coetum-01"
+        }
+      ]
+    },
+    "roman/philip_and_james_apostles": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-03-philippe-summae-honoribus-01"
+        }
+      ]
+    },
+    "roman/matthias_apostle": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-14-matthia-sacratissimo-01",
+          "season": "Temps pascal",
+          "label": "Temps pascal"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-14-matthia-sacratissimo-02",
+          "season": "Temps ordinaire",
+          "label": "Temps ordinaire"
+        }
+      ]
+    },
+    "roman/visitation_of_mary": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-31-concito-gressu-petis-alta-montis-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-31-veni-praecelsa-domina-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-05-31-veniens-mater-inclita-01"
+        }
+      ]
+    },
+    "roman/saint_john_the_baptist": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-24-antra-deserti-teneris-sub-annis-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-24-ut-queant-laxis-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-24-o-nimis-felix-meritique-celsi-01"
+        }
+      ]
+    },
+    "roman/saint_pieter_and_saint_paul": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-29-apostolorum-passio-01"
+        }
+      ],
+      "Premières vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-29-aurea-luce-et-decore-roseo-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-29-felix-per-omnes-festum-mundi-cardines-01"
+        }
+      ],
+      "Secondes vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-06-29-o-roma-felix-01"
+        }
+      ]
+    },
+    "roman/thomas_apostle": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-03-qui-luce-splendes-ordinis-01"
+        }
+      ]
+    },
+    "europe/benedict_of_nursia_abbot": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-11-inter-aeternas-superum-coronas-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-11-inter-aeternas-superum-coronas-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-11-legifer-prudens-venerande-doctor-01"
+        }
+      ]
+    },
+    "roman/mary_magdalene": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-22-magdalae-sidus-mulier-beata-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-22-magdalae-sidus-mulier-beata-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-22-aurora-surgit-lucida-01"
+        }
+      ]
+    },
+    "roman/james_apostle": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-25-te-nostra-laetis-laudibus-01"
+        }
+      ]
+    },
+    "roman/joachim_and_anne_parents_of_mary": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-26-dum-tuas-festo-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-26-dum-tuas-festo-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-26-nocti-succedit-lucifer-01"
+        }
+      ]
+    },
+    "roman/ignatius_of_loyola_priest": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-31-agnae-cohortis-principem-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-07-31-agnae-cohortis-principem-02"
+        }
+      ]
+    },
+    "roman/transfiguration_of_the_lord_sunday": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-caelestis-formam-gloriae-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-dulcis-iesu-memoria-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-o-nata-lux-de-lumine-01"
+        }
+      ]
+    },
+    "roman/transfiguration_of_the_lord_week": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-caelestis-formam-gloriae-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-dulcis-iesu-memoria-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-06-o-nata-lux-de-lumine-01"
+        }
+      ]
+    },
+    "roman/dominic_de_guzman_priest": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-08-novus-athleta-domini-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-08-novus-athleta-domini-02"
+        }
+      ]
+    },
+    "roman/lawrence_of_rome_deacon": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-10-in-martyris-laurentii-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-10-martyris-christi-colimus-triumphum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-propre-08-10-martyris-christi-colimus-triumphum-02"
+        }
+      ]
+    },
+    "roman/teresa_of_jesus_of_avila_virgin": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-regis-superni-nuntia-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-haec-est-dies-qua-candidae-01"
+        }
+      ]
+    },
+    "roman/bartholomew_apostle": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-relucens-inter-principes-01"
+        }
+      ]
+    },
+    "roman/presentation_of_the_blessed_virgin_mary": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-salve-mater-misericordiae-presentation-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-maria-virgo-regia-01"
+        }
+      ]
+    },
+    "roman/virgin_mary_memory": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-o-virgo-mater-filia-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-quae-caritatis-fulgidum-01"
+        }
+      ]
+    },
+    "roman/our_lady_of_the_rosary": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-te-gestientem-gaudiis-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-te-gestientem-gaudiis-02"
+        }
+      ]
+    }
+  },
+  "commons": {
+    "martyrs": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterna-christi-munera-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-rex-gloriose-martyrum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-01",
+          "label": "Ton I"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-autre-ton-01",
+          "label": "Autre ton"
+        }
+      ]
+    },
+    "martyrs_female": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterna-christi-munera-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-rex-gloriose-martyrum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-01",
+          "label": "Ton I"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-autre-ton-01",
+          "label": "Autre ton"
+        }
+      ]
+    },
+    "martyrs_missionnaries": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterna-christi-munera-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-rex-gloriose-martyrum-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-01",
+          "label": "Ton I"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-sanctorum-meritis-autre-ton-01",
+          "label": "Autre ton"
+        }
+      ]
+    },
+    "pastors_doctors": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-doctor-aeternus-coleris-piusque-01"
+        }
+      ]
+    },
+    "saints_doctors": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-doctor-aeternus-coleris-piusque-01"
+        }
+      ]
+    },
+    "virgins_doctors": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-aeterne-sol-qui-lumine-02"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-doctor-aeternus-coleris-piusque-01"
+        }
+      ]
+    },
+    "virgins": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-aptata-virgo-lampade-01",
+          "label": "Une vierge"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-corona-virginum-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-dulci-depromat-carmine-01",
+          "label": "Une vierge"
+        }
+      ]
+    },
+    "virgin-mary": {
+      "Secondes vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-ave-maris-stella-fetes-01",
+          "rank": "Fêtes",
+          "label": "Fêtes"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-ave-maris-stella-memoires-01",
+          "rank": "Mémoires",
+          "label": "Mémoires"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-ave-maris-stella-solennites-01",
+          "rank": "Solennités",
+          "label": "Solennités"
+        }
+      ],
+      "Premières vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-maria-quae-mortalium-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-gloriosa-domina-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-quem-terra-pontus-aethera-01"
+        }
+      ]
+    },
+    "martyr": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-beate-martyr-prospera-01"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-deus-tuorum-militum-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-martyr-dei-01"
+        }
+      ]
+    },
+    "dedicace": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-cunctorum-dominator-alme-01"
+        }
+      ]
+    },
+    "dedicace_outside": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-cunctorum-dominator-alme-01"
+        }
+      ]
+    },
+    "dedicace_inside": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-cunctorum-dominator-alme-01"
+        }
+      ]
+    },
+    "pastors_bishop": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-pastorum-caput-atque-princeps-eveque-01",
+          "label": "Évêque",
+          "pastoralRole": "eveque"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitus-rector-pater-atque-prudens-eveque-01",
+          "label": "Évêque",
+          "pastoralRole": "eveque"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-vir-celse-forma-fulgida-virtutis-eveque-01",
+          "label": "Évêque",
+          "pastoralRole": "eveque"
+        }
+      ]
+    },
+    "pastors_pope": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-pastorum-caput-atque-princeps-pape-01",
+          "label": "Pape",
+          "pastoralRole": "pape"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitus-rector-pater-atque-prudens-pape-01",
+          "label": "Pape",
+          "pastoralRole": "pape"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-vir-celse-forma-fulgida-virtutis-pape-01",
+          "label": "Pape",
+          "pastoralRole": "pape"
+        }
+      ]
+    },
+    "pastors": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-pastorum-caput-atque-princeps-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitus-rector-pater-atque-prudens-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-vir-celse-forma-fulgida-virtutis-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ]
+    },
+    "pastors_missionary": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-pastorum-caput-atque-princeps-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitus-rector-pater-atque-prudens-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-vir-celse-forma-fulgida-virtutis-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ]
+    },
+    "pastors_founder": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-pastorum-caput-atque-princeps-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitus-rector-pater-atque-prudens-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-vir-celse-forma-fulgida-virtutis-pretre-01",
+          "label": "Prêtre",
+          "pastoralRole": "pretre"
+        }
+      ]
+    },
+    "apostles": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-claro-paschali-gaudio-01",
+          "season": "Temps pascal",
+          "label": "Temps pascal"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-o-sempiternae-curiae-careme-01",
+          "season": "Carême",
+          "label": "Carême"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-exsultet-caelum-laudibus-01",
+          "seasonExclusions": [
+            "Temps pascal"
+          ]
+        },
+        {
+          "occurrenceId": "hs-sanctoral-tristes-erant-apostoli-01",
+          "season": "Temps pascal",
+          "label": "Temps pascal"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-o-sempiternae-curiae-01",
+          "seasonExclusions": [
+            "Carême",
+            "Temps pascal"
+          ]
+        }
+      ]
+    },
+    "apostles_evangelist": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-claro-paschali-gaudio-01",
+          "season": "Temps pascal",
+          "label": "Temps pascal"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-o-sempiternae-curiae-careme-01",
+          "season": "Carême",
+          "label": "Carême"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-exsultet-caelum-laudibus-01",
+          "seasonExclusions": [
+            "Temps pascal"
+          ]
+        },
+        {
+          "occurrenceId": "hs-sanctoral-tristes-erant-apostoli-01",
+          "season": "Temps pascal",
+          "label": "Temps pascal"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-o-sempiternae-curiae-01",
+          "seasonExclusions": [
+            "Carême",
+            "Temps pascal"
+          ]
+        }
+      ]
+    },
+    "saints-female": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-haec-femina-laudabilis-01",
+          "label": "Une sainte"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-nobilem-christi-famulam-01",
+          "label": "Une sainte"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-fortem-virili-pectore-01",
+          "label": "Une sainte"
+        }
+      ]
+    },
+    "saints-male": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-corona-celsior-01",
+          "label": "Un saint"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-redemptor-omnium-communs-01",
+          "label": "Un saint"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-redemptor-omnium-communs-02",
+          "label": "Un saint"
+        }
+      ]
+    },
+    "virgins_multiple": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-corona-virginum-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-gaudentes-festum-colimus-01",
+          "label": "Plusieurs vierges"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-iesu-corona-virginum-laudes-01",
+          "label": "Plusieurs vierges"
+        }
+      ]
+    },
+    "trespassed": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-immensae-rex-potentiae-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-immensae-rex-potentiae-defunte-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-immensae-rex-potentiae-defunts-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        }
+      ],
+      "Tierce": [
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunte-tierce-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunts-tierce-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-tierce-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-qui-vivis-ante-saecula-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-vivis-ante-saecula-defunte-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-vivis-ante-saecula-defunts-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-spes-christe-nostrae-veniae-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-spes-christe-nostrae-veniae-defunte-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-spes-christe-nostrae-veniae-defunts-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        }
+      ],
+      "None": [
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunte-none-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunts-none-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-none-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        }
+      ],
+      "Sexte": [
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunte-sexte-01",
+          "label": "Une défunte",
+          "deceasedVariant": "femaleSingle"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-defunts-sexte-01",
+          "label": "Plusieurs défunts",
+          "deceasedVariant": "plural"
+        },
+        {
+          "occurrenceId": "hs-sanctoral-qui-lacrimatus-lazarum-sexte-01",
+          "label": "Un défunt",
+          "deceasedVariant": "maleSingle"
+        }
+      ]
+    },
+    "saints-male_multiple": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-inclitos-christi-famulos-canamus-01",
+          "label": "Plusieurs saints"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-beata-caeli-gaudia-01",
+          "label": "Plusieurs saints"
+        }
+      ]
+    },
+    "saints-male_religious": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-laeti-colentes-famulum-01"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-redemptoris-pietas-colenda-01"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-laeti-colentes-famulum-lectures-01"
+        }
+      ]
+    },
+    "martyr_female_virgin": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-castitatis-signifer-01",
+          "label": "Vierge martyre"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-o-christe-flos-convallium-01",
+          "label": "Vierge martyre"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-virginis-proles-opifexque-matris-01",
+          "label": "Vierge martyre"
+        }
+      ]
+    },
+    "virgins_martyrs": {
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-o-castitatis-signifer-01",
+          "label": "Vierge martyre"
+        }
+      ],
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-o-christe-flos-convallium-01",
+          "label": "Vierge martyre"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-virginis-proles-opifexque-matris-01",
+          "label": "Vierge martyre"
+        }
+      ]
+    },
+    "saints-female_multiple": {
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-christe-cunctorum-sator-et-redemptor-01",
+          "label": "Plusieurs saintes"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-nobiles-christi-famulas-01",
+          "label": "Plusieurs saintes"
+        }
+      ]
+    },
+    "pastors_multiple": {
+      "Office des lectures": [
+        {
+          "occurrenceId": "hs-sanctoral-dum-sacerdotum-celebrant-fideles-01",
+          "label": "Plusieurs pasteurs",
+          "pastoralRole": "multiple"
+        }
+      ],
+      "Laudes": [
+        {
+          "occurrenceId": "hs-sanctoral-hi-sacerdotes-domini-sacrati-01",
+          "label": "Plusieurs pasteurs",
+          "pastoralRole": "multiple"
+        }
+      ],
+      "Vêpres": [
+        {
+          "occurrenceId": "hs-sanctoral-sacrata-nobis-gaudia-01",
+          "label": "Plusieurs pasteurs",
+          "pastoralRole": "multiple"
+        }
+      ]
+    }
+  },
+  "pastoralRoles": {
+    "europe/cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop": {
+      "role": "multiple",
+      "evidence": "commonList: pastors_multiple",
+      "subtitle": "patrons de l’Europe",
+      "commonCodes": [
+        "pastors_multiple"
+      ],
+      "source": "sanctoral/europe/cyril_constantine_the_philosopher_monk_and_methodius_michael_of_thessaloniki_bishop.yaml"
+    },
+    "france/cesaire_of_arles_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/france/cesaire_of_arles_bishop.yaml"
+    },
+    "france/ivo_of_kermartin_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_caritative"
+      ],
+      "source": "sanctoral/france/ivo_of_kermartin_priest.yaml"
+    },
+    "france/john_mary_vianney_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors"
+      ],
+      "source": "sanctoral/france/john_mary_vianney_priest.yaml"
+    },
+    "france/remigius_of_reims_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/france/remigius_of_reims_bishop.yaml"
+    },
+    "roman/adalbert_of_prague_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/adalbert_of_prague_bishop.yaml"
+    },
+    "roman/albert_the_great_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/albert_the_great_bishop.yaml"
+    },
+    "roman/alphonsus_mary_liguori_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/alphonsus_mary_liguori_bishop.yaml"
+    },
+    "roman/ambrose_of_milan_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/ambrose_of_milan_bishop.yaml"
+    },
+    "roman/anselm_of_canterbury_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/anselm_of_canterbury_bishop.yaml"
+    },
+    "roman/ansgar_of_hamburg_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/ansgar_of_hamburg_bishop.yaml"
+    },
+    "roman/anthony_mary_claret_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/anthony_mary_claret_bishop.yaml"
+    },
+    "roman/anthony_of_padua_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/anthony_of_padua_priest.yaml"
+    },
+    "roman/anthony_zaccaria_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_educator",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/anthony_zaccaria_priest.yaml"
+    },
+    "roman/apollinaris_of_ravenna_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/apollinaris_of_ravenna_bishop.yaml"
+    },
+    "roman/athanasius_of_alexandria_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/athanasius_of_alexandria_bishop.yaml"
+    },
+    "roman/augustine_of_canterbury_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/augustine_of_canterbury_bishop.yaml"
+    },
+    "roman/augustine_of_hippo_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/augustine_of_hippo_bishop.yaml"
+    },
+    "roman/basil_the_great_and_gregory_nazianzen_bishops": {
+      "role": "multiple",
+      "evidence": "commonList: pastors_multiple",
+      "subtitle": "évêques et docteurs de l’Église",
+      "commonCodes": [
+        "pastors_doctors",
+        "pastors_multiple"
+      ],
+      "source": "sanctoral/roman/basil_the_great_and_gregory_nazianzen_bishops.yaml"
+    },
+    "roman/bede_the_venerable_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors_doctors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/bede_the_venerable_priest.yaml"
+    },
+    "roman/bernardine_of_siena_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_missionary",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/bernardine_of_siena_priest.yaml"
+    },
+    "roman/blaise_of_sebaste_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors"
+      ],
+      "source": "sanctoral/roman/blaise_of_sebaste_bishop.yaml"
+    },
+    "roman/bonaventure_of_bagnoregio_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/bonaventure_of_bagnoregio_bishop.yaml"
+    },
+    "roman/boniface_of_mainz_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/boniface_of_mainz_bishop.yaml"
+    },
+    "roman/bruno_of_cologne_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/bruno_of_cologne_priest.yaml"
+    },
+    "roman/cajetan_of_thiene_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/cajetan_of_thiene_priest.yaml"
+    },
+    "roman/callistus_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/callistus_i_pope.yaml"
+    },
+    "roman/charles_borromeo_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/charles_borromeo_bishop.yaml"
+    },
+    "roman/clement_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/clement_i_pope.yaml"
+    },
+    "roman/cornelius_i_pope_and_cyprian_of_carthage_bishop_martyrs": {
+      "role": "multiple",
+      "evidence": "commonList: pastors_multiple",
+      "subtitle": "martyrs",
+      "commonCodes": [
+        "martyrs",
+        "pastors_multiple"
+      ],
+      "source": "sanctoral/roman/cornelius_i_pope_and_cyprian_of_carthage_bishop_martyrs.yaml"
+    },
+    "roman/cyril_of_alexandria_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/cyril_of_alexandria_bishop.yaml"
+    },
+    "roman/cyril_of_jerusalem_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/cyril_of_jerusalem_bishop.yaml"
+    },
+    "roman/damasus_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/damasus_i_pope.yaml"
+    },
+    "roman/dominic_de_guzman_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/dominic_de_guzman_priest.yaml"
+    },
+    "roman/eusebius_of_vercelli_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/eusebius_of_vercelli_bishop.yaml"
+    },
+    "roman/fabian_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/fabian_i_pope.yaml"
+    },
+    "roman/fidelis_of_sigmaringen_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors"
+      ],
+      "source": "sanctoral/roman/fidelis_of_sigmaringen_priest.yaml"
+    },
+    "roman/francis_of_sales_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/francis_of_sales_bishop.yaml"
+    },
+    "roman/francis_xavier_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors"
+      ],
+      "source": "sanctoral/roman/francis_xavier_priest.yaml"
+    },
+    "roman/gregory_i_the_great_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et docteur de l’Église",
+      "commonCodes": [
+        "pastors_doctors",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/gregory_i_the_great_pope.yaml"
+    },
+    "roman/gregory_vii_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/gregory_vii_pope.yaml"
+    },
+    "roman/hilary_of_poitiers_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/hilary_of_poitiers_bishop.yaml"
+    },
+    "roman/ignatius_of_antioch_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/ignatius_of_antioch_bishop.yaml"
+    },
+    "roman/ignatius_of_loyola_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_founder",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/ignatius_of_loyola_priest.yaml"
+    },
+    "roman/irenaeus_of_lyon_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/irenaeus_of_lyon_bishop.yaml"
+    },
+    "roman/isidore_of_seville_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/isidore_of_seville_bishop.yaml"
+    },
+    "roman/januarius_i_of_benevento_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/januarius_i_of_benevento_bishop.yaml"
+    },
+    "roman/jerome_of_stridon_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/jerome_of_stridon_priest.yaml"
+    },
+    "roman/john_baptist_de_la_salle_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_educator"
+      ],
+      "source": "sanctoral/roman/john_baptist_de_la_salle_priest.yaml"
+    },
+    "roman/john_bosco_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_educator"
+      ],
+      "source": "sanctoral/roman/john_bosco_priest.yaml"
+    },
+    "roman/john_chrysostom_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/john_chrysostom_bishop.yaml"
+    },
+    "roman/john_damascene_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/john_damascene_priest.yaml"
+    },
+    "roman/john_eudes_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_founder",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/john_eudes_priest.yaml"
+    },
+    "roman/john_henry_newman_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/john_henry_newman_priest.yaml"
+    },
+    "roman/john_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/john_i_pope.yaml"
+    },
+    "roman/john_leonardi_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_missionary",
+        "saints-male_caritative"
+      ],
+      "source": "sanctoral/roman/john_leonardi_priest.yaml"
+    },
+    "roman/john_of_avila": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/john_of_avila.yaml"
+    },
+    "roman/john_of_capistrano_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_missionary",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/john_of_capistrano_priest.yaml"
+    },
+    "roman/john_of_kanty_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_caritative"
+      ],
+      "source": "sanctoral/roman/john_of_kanty_priest.yaml"
+    },
+    "roman/john_paul_ii_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/john_paul_ii_pope.yaml"
+    },
+    "roman/john_xxiii_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/john_xxiii_pope.yaml"
+    },
+    "roman/josaphat_kuntsevych_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/josaphat_kuntsevych_bishop.yaml"
+    },
+    "roman/joseph_of_calasanz_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_educator"
+      ],
+      "source": "sanctoral/roman/joseph_of_calasanz_priest.yaml"
+    },
+    "roman/lawrence_of_brindisi_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/lawrence_of_brindisi_priest.yaml"
+    },
+    "roman/leo_i_the_great_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et docteur de l’Église",
+      "commonCodes": [
+        "pastors_doctors",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/leo_i_the_great_pope.yaml"
+    },
+    "roman/louis_grignion_de_montfort_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors"
+      ],
+      "source": "sanctoral/roman/louis_grignion_de_montfort_priest.yaml"
+    },
+    "roman/martin_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/martin_i_pope.yaml"
+    },
+    "roman/martin_of_tours_bishop": {
+      "role": "eveque",
+      "evidence": "celebration.subtitle",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors"
+      ],
+      "source": "sanctoral/roman/martin_of_tours_bishop.yaml"
+    },
+    "roman/nicholas_of_myra_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/nicholas_of_myra_bishop.yaml"
+    },
+    "roman/norbert_of_xanten_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/norbert_of_xanten_bishop.yaml"
+    },
+    "roman/patrick_of_ireland_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/patrick_of_ireland_bishop.yaml"
+    },
+    "roman/paul_of_the_cross_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/paul_of_the_cross_priest.yaml"
+    },
+    "roman/paul_vi_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/paul_vi_pope.yaml"
+    },
+    "roman/paulinus_of_nola_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/paulinus_of_nola_bishop.yaml"
+    },
+    "roman/peter_canisius_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/peter_canisius_priest.yaml"
+    },
+    "roman/peter_chanel_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/peter_chanel_priest.yaml"
+    },
+    "roman/peter_chrysologus_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/peter_chrysologus_bishop.yaml"
+    },
+    "roman/peter_claver_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_caritative"
+      ],
+      "source": "sanctoral/roman/peter_claver_priest.yaml"
+    },
+    "roman/peter_damian_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/peter_damian_bishop.yaml"
+    },
+    "roman/peter_julian_eymard_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/peter_julian_eymard_priest.yaml"
+    },
+    "roman/philip_neri_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/philip_neri_priest.yaml"
+    },
+    "roman/pius_francesco_forgione_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/pius_francesco_forgione_priest.yaml"
+    },
+    "roman/pius_v_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/pius_v_pope.yaml"
+    },
+    "roman/pius_x_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/pius_x_pope.yaml"
+    },
+    "roman/polycarp_of_smyrna_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/polycarp_of_smyrna_bishop.yaml"
+    },
+    "roman/pontian_i_pope_and_hippolytus_of_rome_priest": {
+      "role": "multiple",
+      "evidence": "commonList: pastors_multiple",
+      "subtitle": "martyrs",
+      "commonCodes": [
+        "martyrs",
+        "pastors_multiple"
+      ],
+      "source": "sanctoral/roman/pontian_i_pope_and_hippolytus_of_rome_priest.yaml"
+    },
+    "roman/raymond_of_penyafort_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/raymond_of_penyafort_priest.yaml"
+    },
+    "roman/robert_bellarmine_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et docteur de l’Église",
+      "commonCodes": [
+        "pastors_bishop",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/robert_bellarmine_bishop.yaml"
+    },
+    "roman/sharbel_makhluf_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_religious"
+      ],
+      "source": "sanctoral/roman/sharbel_makhluf_priest.yaml"
+    },
+    "roman/stanislaus_of_szczepanow_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/stanislaus_of_szczepanow_bishop.yaml"
+    },
+    "roman/sylvester_i_pope": {
+      "role": "pape",
+      "evidence": "commonList: pastors_pope",
+      "subtitle": "pape",
+      "commonCodes": [
+        "pastors_pope"
+      ],
+      "source": "sanctoral/roman/sylvester_i_pope.yaml"
+    },
+    "roman/thomas_aquinas_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre et docteur de l’Église",
+      "commonCodes": [
+        "pastors",
+        "pastors_doctors"
+      ],
+      "source": "sanctoral/roman/thomas_aquinas_priest.yaml"
+    },
+    "roman/thomas_becket_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque et martyr",
+      "commonCodes": [
+        "martyr",
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/thomas_becket_bishop.yaml"
+    },
+    "roman/timothy_of_ephesus_and_titus_of_crete_bishops": {
+      "role": "multiple",
+      "evidence": "commonList: pastors_multiple",
+      "subtitle": "évêques",
+      "commonCodes": [
+        "pastors_multiple"
+      ],
+      "source": "sanctoral/roman/timothy_of_ephesus_and_titus_of_crete_bishops.yaml"
+    },
+    "roman/turibius_of_mogrovejo_bishop": {
+      "role": "eveque",
+      "evidence": "commonList: pastors_bishop",
+      "subtitle": "évêque",
+      "commonCodes": [
+        "pastors_bishop"
+      ],
+      "source": "sanctoral/roman/turibius_of_mogrovejo_bishop.yaml"
+    },
+    "roman/vincent_de_paul_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors",
+        "saints-male_caritative"
+      ],
+      "source": "sanctoral/roman/vincent_de_paul_priest.yaml"
+    },
+    "roman/vincent_ferrer_priest": {
+      "role": "pretre",
+      "evidence": "celebration.subtitle",
+      "subtitle": "prêtre",
+      "commonCodes": [
+        "pastors_missionary"
+      ],
+      "source": "sanctoral/roman/vincent_ferrer_priest.yaml"
+    }
+  },
+  "references": {
+    "christmas_27": [
+      "apostles"
+    ]
+  }
+}

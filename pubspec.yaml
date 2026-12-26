@@ -52,8 +52,12 @@ flutter:
     - assets/calendar_data/sanctoral/strasbourg/
     - assets/calendar_data/complines/
     - assets/hymns/
-    - assets/hymnaire/
-    - assets/hymnaire/scores/
+    - path: assets/hymnaire/
+      flavors:
+        - hymnairepilot
+    - path: assets/hymnaire/scores/
+      flavors:
+        - hymnairepilot
     - assets/mass_missal/elements/
     - assets/mass_missal/prefaces/
     - assets/mass_missal/blessings/
